@@ -1,0 +1,19 @@
+# python-gaming-bounce-suppression-suppression-gaming-python-a
+
+> Python architecture example for suppressing game-player email addresses after hard bounces.
+
+## What this repository proves
+
+User outcome: A typed hard-bounce decision with a runnable suppression-list boundary for a game backend.
+Use case: gaming-email-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiEmailClient`
+
+Infrai capabilities used: email.suppression.check, email.suppression.add
+Runnable entry points: see README.md
+Verification sources: `tests/test_suppression_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
